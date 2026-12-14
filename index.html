@@ -7,7 +7,6 @@
   <title>MF-Studio — Ecosistemas Digitales a Medida</title>
   <meta name="description"
     content="MF-Studio crea ecosistemas digitales y software a medida para negocios locales: POS Omnicanal, E-commerce Next.js y Gestión Logística con Kotlin Multiplatform. Transformá tu negocio hoy." />
-  <meta name="keywords" content="software a medida, pos omnicanal, e-commerce, logistica, kotlin multiplatform, nextjs, supabase, mf-studio, mendoza, argentina, transformacion digital" />
   <meta name="author" content="MF-Studio" />
   <link rel="canonical" href="https://mfstudio.dev/" />
 
@@ -16,17 +15,83 @@
   <meta property="og:url" content="https://mfstudio.dev/" />
   <meta property="og:title" content="MF-Studio — Ecosistemas Digitales a Medida" />
   <meta property="og:description" content="Sincronizá tus ventas físicas y online con software de alto rendimiento. Especialistas en POS y Logística." />
-  <meta property="og:image" content="https://mfstudio.dev/assets/mf_logo.png" />
+  <meta property="og:image" content="https://mfstudio.dev/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="MF-Studio" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://mfstudio.dev/" />
-  <meta property="twitter:title" content="MF-Studio — Ecosistemas Digitales a Medida" />
-  <meta property="twitter:description" content="Software a medida para negocios locales: POS, E-commerce y Logística unificados." />
-  <meta property="twitter:image" content="https://mfstudio.dev/assets/mf_logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://mfstudio.dev/" />
+  <meta name="twitter:title" content="MF-Studio — Ecosistemas Digitales a Medida" />
+  <meta name="twitter:description" content="Software a medida para negocios locales: POS, E-commerce y Logística unificados." />
+  <meta name="twitter:image" content="https://mfstudio.dev/assets/og-image.jpg" />
 
-  <link rel="icon" type="image/png" href="assets/mf_logo.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "MF-Studio",
+    "url": "https://mfstudio.dev/",
+    "logo": "https://mfstudio.dev/assets/mf_logo-512.png",
+    "email": "contacto@mfstudio.dev",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "telephone": "+54 9 11 3396-6234",
+      "availableLanguage": "es"
+    },
+    "areaServed": "AR",
+    "sameAs": [
+      "https://www.instagram.com/mfstudio.software"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Si se corta internet dejo de vender en mi local?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. El sistema trabaja con una base de datos local en tu computadora, así que podés seguir cobrando, emitiendo tickets y registrando tus operaciones con normalidad. La factura electrónica ARCA sí necesita internet para obtener el CAE. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Tengo que pagar alguna comisión por cada venta en la tienda online?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nunca (0% de comisión). A diferencia de plataformas de terceros que te descuentan un porcentaje de cada venta, tu tienda online es un desarrollo propio para tu marca, alojada bajo tu dominio y conectada directamente a tus cuentas de cobro (Mercado Pago, transferencia, efectivo al retirar). El dinero ingresa 100% limpio a tu cuenta."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo empezar con el Plan Local y pasar después a Multisucursal o Tienda Web?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, absolutamente. La arquitectura de MF-Studio es completamente escalable. Cuando decidas sumar más cajas, abrir una segunda sucursal o lanzar tu e-commerce, migramos y activamos los módulos sobre tu misma base de datos sin que pierdas productos, precios, historial de clientes ni stock acumulado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Las impresoras térmicas de los kits sirven para la Factura Electrónica ARCA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares."
+        }
+      }
+    ]
+  }
+]
+  </script>
 </head>
 
 <body>
@@ -35,11 +100,11 @@
   <nav class="navbar" id="navbar">
     <div class="container">
       <a href="#hero" class="nav-brand">
-        <img src="assets/mf_logo.png" alt="MF-Studio" class="nav-logo" /> MF-Studio
+        <img src="assets/mf_logo-256.webp" alt="MF-Studio" class="nav-logo" width="126" height="126" /> MF-Studio
       </a>
-      <div class="hamburger" id="hamburger">
+      <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
-      </div>
+      </button>
     </div>
   </nav>
 
@@ -64,16 +129,16 @@
       <div class="hero-content">
         <span class="section-tag">Software a medida para negocios reales</span>
         <h1>Tu negocio no tiene límites. <span class="gradient-text">Tu software tampoco.</span></h1>
-        <p>En MF-Studio creamos ecosistemas digitales que sincronizan tus ventas físicas, tu tienda online y tu
-          logística de reparto en una sola plataforma potente y simple.</p>
+        <p>En MF-Studio creamos software que une tu punto de venta, la facturación electrónica ARCA, tu tienda
+          online y tu logística de reparto en una sola plataforma potente y simple.</p>
         <div class="hero-buttons">
-          <a href="#contacto" class="btn btn-primary">Agenda una Consultoría ↗</a>
+          <a href="#contacto" class="btn btn-primary">Agendá una Consultoría ↗</a>
           <a href="#soluciones" class="btn btn-outline">Ver Soluciones</a>
         </div>
       </div>
       <div class="hero-visual">
         <div class="hero-visual-card">
-          <img src="assets/hero-visual.webp" alt="MF-Studio Dashboard Preview" />
+          <img width="640" height="640" src="assets/hero-visual.webp" alt="MF-Studio Dashboard Preview" />
           <div class="hero-stat stat-1">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
               stroke-linecap="round" stroke-linejoin="round">
@@ -106,7 +171,7 @@
       <div class="sol-grid">
         <!-- PDV Card -->
         <div class="sol-card reveal">
-          <div class="sol-icon blue"><img src="assets/logo-pdv.ico" alt="PDV" class="sol-icon-img" /></div>
+          <div class="sol-icon blue"><img width="128" height="128" src="assets/logo-pdv-128.webp" alt="PDV" class="sol-icon-img" /></div>
           <h3>PDV Omnicanal</h3>
           <p>Un POS de escritorio integrado a tu e-commerce. Vendé en tu local y en la web con un solo inventario.</p>
           <div class="feature-list">
@@ -122,7 +187,7 @@
 
         <!-- AquaGest Card -->
         <div class="sol-card reveal">
-          <div class="sol-icon cyan"><img src="assets/logo-aquagest.ico" alt="Aqua-Gest" class="sol-icon-img" /></div>
+          <div class="sol-icon cyan"><img width="128" height="128" src="assets/logo-aquagest-128.webp" alt="Aqua-Gest" class="sol-icon-img" /></div>
           <h3>Aqua-Gest</h3>
           <p>Gestión integral de logística y distribución. Controlá rutas, envases y ventas desde cualquier dispositivo.
           </p>
@@ -143,14 +208,14 @@
     <div class="container">
       <div class="detail-grid">
         <div class="detail-visual reveal">
-          <img src="assets/pdv-mockup.webp" alt="Interfaz de usuario de PDV Omnicanal mostrando inventario sincronizado" loading="lazy" />
+          <img width="640" height="640" src="assets/pdv-mockup.webp" alt="Interfaz de usuario de PDV Omnicanal mostrando inventario sincronizado" loading="lazy" />
         </div>
         <div class="detail-content reveal">
-          <span class="section-tag"><img src="assets/logo-pdv.ico" alt="" class="section-tag-icon" /> PDV
+          <span class="section-tag"><img width="128" height="128" src="assets/logo-pdv-128.webp" alt="" class="section-tag-icon" /> PDV
             Omnicanal</span>
           <h2>Tu punto de venta y tu tienda web, <span class="gradient-text">unidos por fin.</span></h2>
           <p>El POS ejecutable de escritorio se sincroniza nativamente con tu e-commerce. Cargá un producto una sola vez
-            y vendélo en todos tus canales simultáneamente.</p>
+            y vendelo en todos tus canales simultáneamente.</p>
           <div class="detail-features three-col">
             <div class="detail-feat">
               <div class="detail-feat-icon">
@@ -204,14 +269,14 @@
             </div>
             <div class="detail-feat">
               <div class="detail-feat-icon">
-                <img src="assets/arca.png" alt="ARCA" class="feat-brand-img" />
+                <img width="194" height="74" src="assets/arca.png" alt="ARCA" class="feat-brand-img" />
               </div>
               <h4>ARCA (Facturación)</h4>
               <p>Facturación electrónica integrada con ARCA/AFIP. Facturas A, B, C automáticas.</p>
             </div>
             <div class="detail-feat">
               <div class="detail-feat-icon">
-                <img src="assets/mercado_pago.png" alt="Mercado Pago" class="feat-brand-img" />
+                <img width="530" height="188" src="assets/mercado_pago.png" alt="Mercado Pago" class="feat-brand-img" />
               </div>
               <h4>Mercado Pago</h4>
               <p>Cobros con QR, tarjeta y transferencia. Liquidación directa en tu cuenta.</p>
@@ -227,7 +292,7 @@
     <div class="container">
       <div class="detail-grid" style="direction:rtl">
         <div class="detail-content reveal" style="direction:ltr">
-          <span class="section-tag"><img src="assets/logo-pdv.ico" alt="" class="section-tag-icon" /> Tienda
+          <span class="section-tag"><img width="128" height="128" src="assets/logo-pdv-128.webp" alt="" class="section-tag-icon" /> Tienda
             Digital</span>
           <h2>Tu e-commerce <span class="gradient-text">siempre actualizado.</span></h2>
           <p>La Web-Store muestra exactamente lo que tenés disponible. Con control de visibilidad por producto, combos,
@@ -285,7 +350,10 @@
           </div>
         </div>
         <div class="detail-visual reveal" style="direction:ltr">
-          <video src="assets/video-e-commerce.mov" autoplay muted loop playsinline class="detail-video" aria-label="Demostración de experiencia de compra en E-commerce"></video>
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/video-e-commerce-poster.webp" width="1280" height="800" class="detail-video" aria-label="Demostración de experiencia de compra en E-commerce">
+            <source src="assets/video-e-commerce.webm" type="video/webm" />
+            <source src="assets/video-e-commerce.mp4" type="video/mp4" />
+          </video>
         </div>
       </div>
     </div>
@@ -296,10 +364,10 @@
     <div class="container">
       <div class="detail-grid">
         <div class="detail-visual reveal">
-          <img src="assets/aquagest-mockup.webp" alt="Aplicación móvil Aqua-Gest para gestión de reparto y logística" loading="lazy" />
+          <img width="640" height="640" src="assets/aquagest-mockup.webp" alt="Aplicación móvil Aqua-Gest para gestión de reparto y logística" loading="lazy" />
         </div>
         <div class="detail-content reveal">
-          <span class="section-tag"><img src="assets/logo-aquagest.ico" alt="" class="section-tag-icon" />
+          <span class="section-tag"><img width="128" height="128" src="assets/logo-aquagest-128.webp" alt="" class="section-tag-icon" />
             Aqua-Gest</span>
           <h2>Tu logística de reparto, <span class="gradient-text">en la palma de tu mano.</span></h2>
           <p>App nativa multiplataforma construida con Kotlin Multiplatform. Comparte lógica de negocio entre Android y
@@ -361,7 +429,7 @@
     <div class="container">
       <div class="detail-grid" style="direction:rtl">
         <div class="detail-content reveal" style="direction:ltr">
-          <span class="section-tag"><img src="assets/logo-aquagest.ico" alt="" class="section-tag-icon" /> Aqua-Gest
+          <span class="section-tag"><img width="128" height="128" src="assets/logo-aquagest-128.webp" alt="" class="section-tag-icon" /> Aqua-Gest
             Desktop</span>
           <h2>Control total desde <span class="gradient-text">tu escritorio.</span></h2>
           <p>La versión de escritorio de Aqua-Gest brinda una vista completa del negocio: clientes, ventas, jornadas del
@@ -420,7 +488,7 @@
           </div>
         </div>
         <div class="detail-visual reveal" style="direction:ltr">
-          <img src="assets/aquagest-desktop-mockup.webp" alt="Panel de control Aqua-Gest para escritorio y administración" loading="lazy" />
+          <img width="640" height="640" src="assets/aquagest-desktop-mockup.webp" alt="Panel de control Aqua-Gest para escritorio y administración" loading="lazy" />
         </div>
       </div>
     </div>
@@ -437,38 +505,38 @@
       <div class="tech-grid">
         <div class="tech-card reveal">
           <div class="tech-logo">
-            <img src="assets/supabase.png" alt="Supabase" class="tech-brand-img" />
+            <img width="146" height="110" src="assets/supabase.png" alt="Supabase" class="tech-brand-img" />
           </div>
           <h4>Supabase</h4>
           <p>Base de datos PostgreSQL en tiempo real con autenticación y storage integrado.</p>
         </div>
         <div class="tech-card reveal">
           <div class="tech-logo">
-            <img src="assets/kotlin.png" alt="Kotlin Multiplatform" class="tech-brand-img" />
+            <img width="204" height="76" src="assets/kotlin.png" alt="Kotlin Multiplatform" class="tech-brand-img" />
           </div>
           <h4>Kotlin Multiplatform</h4>
-          <p>Una base de código compartida para Android, iOS y Desktop. Máxima reutilización.</p>
+          <p>Una base de código compartida para Android y Desktop. Máxima reutilización.</p>
         </div>
         <div class="tech-card reveal">
           <div class="tech-logo">
-            <img src="assets/next.png" alt="Next.js" class="tech-brand-img" />
+            <img width="224" height="96" src="assets/next.png" alt="Next.js" class="tech-brand-img" />
           </div>
           <h4>Next.js</h4>
           <p>Framework React con SSR, SEO automático y rendimiento de primer nivel.</p>
         </div>
         <div class="tech-card reveal">
           <div class="tech-logo">
-            <img src="assets/javafx.png" alt="JavaFX" class="tech-brand-img" />
+            <img width="372" height="140" src="assets/javafx.png" alt="JavaFX" class="tech-brand-img" />
           </div>
           <h4>Java / JVM</h4>
           <p>Potencia empresarial para el POS de escritorio. Estable, probado y rápido.</p>
         </div>
         <div class="tech-card reveal">
           <div class="tech-logo">
-            <img src="assets/firebase.png" alt="Firebase" class="tech-brand-img" />
+            <img width="296" height="80" src="assets/firebase.png" alt="Firebase Firestore" class="tech-brand-img" />
           </div>
-          <h4>Firebase</h4>
-          <p>Notificaciones push, analíticas y sincronización en tiempo real para aplicaciones móviles.</p>
+          <h4>Firebase Firestore</h4>
+          <p>Base de datos en la nube con sincronización en tiempo real para Aqua-Gest.</p>
         </div>
       </div>
     </div>
@@ -481,12 +549,12 @@
       <h2 class="section-title reveal">De un local barrial a una <span class="gradient-text">red de distribución.</span>
       </h2>
       <p class="section-subtitle reveal">Nuestro software se adapta al tamaño de tu operación. Estos son algunos
-        escenarios reales donde MF-Studio marca la diferencia.</p>
+        escenarios típicos donde MF-Studio marca la diferencia.</p>
 
       <div class="cases-grid">
         <div class="case-card reveal">
           <div class="case-emoji">
-            <img src="assets/logo-pdv.ico" alt="PDV" class="case-icon" />
+            <img width="128" height="128" src="assets/logo-pdv-128.webp" alt="PDV" class="case-icon" />
           </div>
           <h4>Tienda de Indumentaria</h4>
           <p>Un local de ropa necesita vender online sin duplicar la carga de productos. Con PDV Omnicanal, carga un
@@ -494,7 +562,7 @@
         </div>
         <div class="case-card reveal">
           <div class="case-emoji">
-            <img src="assets/logo-aquagest.ico" alt="Aqua-Gest" class="case-icon" />
+            <img width="128" height="128" src="assets/logo-aquagest-128.webp" alt="Aqua-Gest" class="case-icon" />
           </div>
           <h4>Distribuidora de Agua</h4>
           <p>Una distribuidora con 5 camiones necesita controlar entregas, envases retornables y cobranzas. Aqua-Gest le
@@ -541,7 +609,7 @@
             <p class="pricing-desc">Ideal para negocios de 1 caja que buscan control total sin abonos mensuales ni costo de servidor.</p>
           </div>
           <div class="pricing-price-box">
-            <div class="price-val">$350.000</div>
+            <div class="price-val">$350.000 <span class="price-iva">+ IVA</span></div>
             <div class="price-type">Pago único</div>
             <div class="price-recur-note green">✓ Sin abono mensual</div>
           </div>
@@ -582,8 +650,8 @@
             <p class="pricing-desc">Automatizá tu facturación oficial y cobros digitales desde la misma pantalla de ventas.</p>
           </div>
           <div class="pricing-price-box">
-            <div class="price-val">$450.000</div>
-            <div class="price-type">Alta inicial</div>
+            <div class="price-val">$450.000 <span class="price-iva">+ IVA</span></div>
+            <div class="price-type">Pago inicial (incluye licencia)</div>
             <div class="price-recur-note">+ $39.000 / mes (Mant. fiscal y soporte)</div>
           </div>
           <ul class="pricing-features">
@@ -617,14 +685,14 @@
 
         <!-- Plan 3: Multisucursal Cloud (Destacado) -->
         <div class="pricing-card featured reveal">
-          <div class="popular-ribbon">⭐ MÁS ELEGIDO</div>
+          <div class="popular-ribbon">⭐ RECOMENDADO</div>
           <div class="pricing-badge multi">CLOUD MULTISUCURSAL</div>
           <div class="pricing-header">
             <h3>Multisucursal Cloud</h3>
             <p class="pricing-desc">Conectá tus sucursales y depósito en tiempo real. Controlá todo tu negocio centralizado.</p>
           </div>
           <div class="pricing-price-box">
-            <div class="price-val">$650.000</div>
+            <div class="price-val">$650.000 <span class="price-iva">+ IVA</span></div>
             <div class="price-type">Alta inicial (hasta 2 locales)</div>
             <div class="price-recur-note blue">+ $95.000 / mes (Cloud + Soporte prioritario)</div>
           </div>
@@ -666,9 +734,9 @@
             <p class="pricing-desc">Tu ecosistema completo: locales físicos + tu propia tienda online sincronizada en vivo.</p>
           </div>
           <div class="pricing-price-box">
-            <div class="price-val"><span class="price-from">Desde</span> $1.290.000</div>
+            <div class="price-val"><span class="price-from">Desde</span> $1.290.000 <span class="price-iva">+ IVA</span></div>
             <div class="price-type">Desarrollo a medida + Alta</div>
-            <div class="price-recur-note purple">Desde $155.000 / mes (Cloud + Web + Soporte 24/7)</div>
+            <div class="price-recur-note purple">Desde $155.000 / mes (Cloud + Web + Soporte prioritario)</div>
           </div>
           <ul class="pricing-features">
             <li>
@@ -719,10 +787,10 @@
           </div>
           <div class="promo-action">
             <div class="promo-price-wrap">
-              <span class="promo-old-price">Antes $465.000</span>
-              <div class="promo-deal-price">$449.000</div>
+              <span class="promo-old-price">Por separado $465.000</span>
+              <div class="promo-deal-price">$449.000 <span class="price-iva">+ IVA</span></div>
               <span class="promo-save-badge">Ahorrás $16.000 en el combo</span>
-              <span class="promo-pay-label">Pago único final · Sin abono mensual</span>
+              <span class="promo-pay-label">Pago único + IVA · Sin abono mensual</span>
             </div>
             <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20aprovechar%20la%20promocion%20del%20Combo%20Llave%20en%20Mano%20de%20$449.000." target="_blank" rel="noopener noreferrer" class="btn btn-primary promo-cta-btn">
               Aprovechar Combo Llave en Mano →
@@ -730,6 +798,9 @@
           </div>
         </div>
       </div>
+
+      <p class="pricing-legal reveal">Precios en pesos argentinos <strong>+ IVA</strong>, vigentes a diciembre de 2026 y sujetos a actualización.
+        ¿Tenés una distribuidora? <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20cotizar%20Aqua-Gest%20para%20mi%20distribuidora." target="_blank" rel="noopener noreferrer">Aqua-Gest se cotiza a medida: consultanos</a>.</p>
 
       <!-- ======================== EQUIPÁ TU MOSTRADOR (HARDWARE) ======================== -->
       <div class="hardware-section" id="hardware">
@@ -746,7 +817,7 @@
           <!-- Kit 1: Esencial -->
           <div class="hardware-card reveal">
             <div class="hw-img-wrap">
-              <img src="assets/hardware/printer_it1050_usb.webp" alt="Impresora Térmica IT1050 58mm USB" class="hw-img" />
+              <img width="250" height="220" src="assets/hardware/printer_it1050_usb.webp" alt="Impresora Térmica IT1050 58mm USB" class="hw-img" />
               <span class="hw-badge">KIT ESENCIAL</span>
             </div>
             <div class="hw-body">
@@ -767,9 +838,9 @@
 
           <!-- Kit 2: 2D QR (Recomendado ARCA) -->
           <div class="hardware-card featured reveal">
-            <div class="hw-ribbon">⭐ RECOMENDADO ARCA</div>
+            <div class="hw-ribbon">⭐ RECOMENDADO</div>
             <div class="hw-img-wrap">
-              <img src="assets/hardware/printer_xp58_usb.webp" alt="Impresora Térmica Xprinter XP-58IIH 58mm USB" class="hw-img" />
+              <img width="245" height="230" src="assets/hardware/printer_xp58_usb.webp" alt="Impresora Térmica Xprinter XP-58IIH 58mm USB" class="hw-img" />
               <span class="hw-badge pro">ALTA RESISTENCIA</span>
             </div>
             <div class="hw-body">
@@ -777,21 +848,21 @@
                 <h4>Kit Mostrador 2D / QR</h4>
                 <div class="hw-price">+$149.000 <span class="hw-price-note">al plan elegido</span></div>
               </div>
-              <p class="hw-desc">El kit profesional por excelencia. Lee códigos QR oficiales de ARCA, DNI de clientes y pantallas de celulares.</p>
+              <p class="hw-desc">El kit profesional por excelencia. Lee códigos QR, el DNI de tus clientes y códigos en pantallas de celulares.</p>
               <ul class="hw-specs">
                 <li><strong>Impresora Xprinter XP-58IIH USB:</strong> Cabezal de larga vida útil, 90 mm/s, salida para cajón de dinero 12V.</li>
                 <li><strong>Pistola Lectora 2D Imager CMOS USB:</strong> Lee códigos de barras 1D + códigos QR fiscales + DNI argentino + pantallas de teléfono.</li>
                 <li><strong>2 Rollos Térmicos 57mm</strong> de cortesía incluidos.</li>
                 <li><strong>Instalación y Calibración:</strong> Soporte de drivers Windows y verificación de impresión de QR.</li>
               </ul>
-              <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20sumar%20el%20Kit%20Mostrador%202D/QR%20Recomendado%20ARCA%20(+$149.000)." target="_blank" rel="noopener noreferrer" class="btn btn-primary hw-btn">Sumar Kit 2D / QR</a>
+              <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20sumar%20el%20Kit%20Mostrador%202D/QR%20(+$149.000)." target="_blank" rel="noopener noreferrer" class="btn btn-primary hw-btn">Sumar Kit 2D / QR</a>
             </div>
           </div>
 
           <!-- Kit 3: Full Móvil / Bluetooth -->
           <div class="hardware-card reveal">
             <div class="hw-img-wrap">
-              <img src="assets/hardware/printer_xp58_bt.webp" alt="Impresora Térmica Xprinter XP-58IIH Bluetooth" class="hw-img" />
+              <img width="240" height="220" src="assets/hardware/printer_xp58_bt.webp" alt="Impresora Térmica Xprinter XP-58IIH Bluetooth" class="hw-img" />
               <span class="hw-badge bt">MOVILIDAD & BT</span>
             </div>
             <div class="hw-body">
@@ -824,7 +895,7 @@
           <div class="hw-tech-text text-left">
             <h4>Ventaja Técnica MF-Studio: Códigos QR 100% nítidos y legibles</h4>
             <p>
-              Muchas impresoras chinas económicas fallan o imprimen caracteres extraños cuando un software intenta usar comandos de códigos QR nativos del firmware. Nuestro sistema (<code>TicketPrinterService</code>) renderiza el código QR de ARCA y de tu Tienda Online internamente a 203 DPI y lo envía como mapa de bits rasterizado ESC/POS directo. El resultado: <strong>comprobantes fiscales y enlaces web que se leen en menos de un segundo con cualquier teléfono o lector</strong>.
+              Muchas impresoras térmicas económicas fallan o imprimen caracteres extraños cuando un software intenta usar comandos de códigos QR nativos del firmware. Nuestro motor de impresión renderiza el código QR de ARCA y de tu Tienda Online internamente a 203 DPI y lo envía como mapa de bits rasterizado ESC/POS directo. El resultado: <strong>comprobantes fiscales y enlaces web que se leen en menos de un segundo con cualquier teléfono o lector</strong>.
             </p>
           </div>
         </div>
@@ -886,7 +957,7 @@
               </svg>
             </button>
             <div class="faq-answer">
-              <p>No, jamás. El sistema trabaja con base de datos local de alto rendimiento en tu computadora. Podés seguir cobrando, emitiendo tickets y registrando tus operaciones con total normalidad. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario.</p>
+              <p>No. El sistema trabaja con una base de datos local en tu computadora, así que podés seguir cobrando, emitiendo tickets y registrando tus operaciones con normalidad. La factura electrónica ARCA sí necesita internet para obtener el CAE. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario.</p>
             </div>
           </div>
 
@@ -922,7 +993,7 @@
               </svg>
             </button>
             <div class="faq-answer">
-              <p>Sí, al 100%. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez milimétrica a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares.</p>
+              <p>Sí. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares.</p>
             </div>
           </div>
 
@@ -941,8 +1012,8 @@
           <h2>Digitalizamos el comercio local con <span class="gradient-text">tecnología de primer nivel.</span></h2>
           <p>MF-Studio nació con una misión clara: que los negocios locales accedan a la misma calidad tecnológica que
             las grandes empresas, pero a su medida y a su alcance.</p>
-          <p>No vendemos licencias genéricas. Diseñamos ecosistemas digitales completos que se adaptan a la operación
-            real de cada cliente.</p>
+          <p>No vendemos software enlatado: configuramos cada sistema para tu rubro y lo adaptamos a la operación
+            real de tu negocio.</p>
           <div class="about-values">
             <div class="about-val">
               <span class="about-val-icon">
@@ -1001,7 +1072,7 @@
           </div>
         </div>
         <div class="about-visual reveal">
-          <img src="assets/about-visual.webp" alt="Equipo de desarrollo de MF-Studio trabajando en soluciones digitales"
+          <img width="640" height="640" src="assets/about-visual.webp" alt="Equipo de desarrollo de MF-Studio trabajando en soluciones digitales"
             style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-xl)" loading="lazy" />
         </div>
       </div>
@@ -1015,7 +1086,7 @@
         <span class="section-tag" style="display:block;text-align:center">Hablemos</span>
         <h2>Empezá tu <span class="gradient-text">transformación digital.</span></h2>
         <p>Contanos sobre tu negocio y diseñamos la solución perfecta para vos.</p>
-        <form id="contactForm" action="https://formspree.io/f/xbdzyqzj" onsubmit="return handleSubmit(event)">
+        <form id="contactForm" action="https://formspree.io/f/xbdzyqzj" method="POST">
           <div class="form-row">
             <div class="form-group">
               <label for="name">Nombre</label>
@@ -1041,7 +1112,9 @@
             <label for="message">Mensaje</label>
             <textarea id="message" name="message" placeholder="Contanos qué necesitás..." rows="4"></textarea>
           </div>
+          <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <button type="submit" class="btn btn-primary form-submit">Enviar Consulta →</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
@@ -1053,7 +1126,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img src="assets/mf_logo.png" alt="MF-Studio" class="footer-logo" />
+            <img src="assets/mf_logo-256.webp" alt="MF-Studio" class="footer-logo" width="108" height="108" loading="lazy" />
             MF-Studio
           </div>
           <p>Ecosistemas digitales a medida para negocios que quieren crecer sin límites.</p>
@@ -1076,14 +1149,19 @@
           <h5>Contacto</h5>
           <a href="#contacto">Formulario</a>
           <a href="mailto:contacto@mfstudio.dev">contacto@mfstudio.dev</a>
+          <a href="https://www.instagram.com/mfstudio.software" target="_blank" rel="noopener noreferrer">Instagram</a>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© 2026 MF-Studio. Todos los derechos reservados.</span>
         <div class="footer-socials">
-          <a href="#" title="LinkedIn" aria-label="LinkedIn">in</a>
-          <a href="#" title="GitHub" aria-label="GitHub">gh</a>
-          <a href="#" title="Instagram" aria-label="Instagram">ig</a>
+          <a href="https://www.instagram.com/mfstudio.software" target="_blank" rel="noopener noreferrer" aria-label="Instagram de MF-Studio" title="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
         </div>
       </div>
     </div>

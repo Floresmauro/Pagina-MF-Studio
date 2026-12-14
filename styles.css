@@ -86,6 +86,7 @@ a:hover {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block
 }
 
@@ -326,6 +327,10 @@ h1, h2, h3, h4, h5, h6, p, span, li {
 /* Hamburger */
 .hamburger {
   display: none;
+  background: none;
+  border: 0;
+  padding: 8px;
+  color: inherit;
   flex-direction: column;
   gap: 5px;
   cursor: pointer;
@@ -1103,6 +1108,29 @@ body.menu-open {
   margin-bottom: 1rem;
 }
 
+.price-iva {
+  display: block;
+  font-size: .42em;
+  font-weight: 600;
+  letter-spacing: .04em;
+  opacity: .75;
+  white-space: nowrap;
+}
+
+.pricing-legal {
+  max-width: 760px;
+  margin: 2rem auto 0;
+  font-size: .85rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.pricing-legal a {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
 .pricing-btn {
   width: 100%;
   text-align: center;
@@ -1844,7 +1872,7 @@ body.menu-open {
 }
 
 /* ---------- Scroll Animations ---------- */
-.reveal {
+.js .reveal {
   opacity: 0;
   transform: translateY(30px);
   transition: opacity .7s var(--ease-out), transform .7s var(--ease-out);
@@ -1853,6 +1881,58 @@ body.menu-open {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Con el menú móvil abierto, la barra (logo + botón cerrar) queda sobre el overlay */
+body.menu-open .navbar {
+  z-index: 10001;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+/* ---------- Accesibilidad ---------- */
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
+
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.form-status {
+  min-height: 1.5em;
+  margin-top: .75rem;
+  text-align: center;
+  font-size: .9rem;
+}
+
+.form-status.error {
+  color: #ff6b6b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0s !important;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* ---------- Responsive ---------- */
