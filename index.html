@@ -58,7 +58,7 @@
         "name": "¿Si se corta internet dejo de vender en mi local?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No, jamás. El sistema trabaja con base de datos local de alto rendimiento en tu computadora. Podés seguir cobrando, emitiendo tickets y registrando tus operaciones con total normalidad. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario."
+          "text": "No. El sistema trabaja con una base de datos local en tu computadora, así que podés seguir cobrando, emitiendo tickets y registrando tus operaciones con normalidad. La factura electrónica ARCA sí necesita internet para obtener el CAE. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario."
         }
       },
       {
@@ -82,7 +82,7 @@
         "name": "¿Las impresoras térmicas de los kits sirven para la Factura Electrónica ARCA?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí, al 100%. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez milimétrica a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares."
+          "text": "Sí. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares."
         }
       }
     ]
@@ -126,8 +126,8 @@
       <div class="hero-content">
         <span class="section-tag">Software a medida para negocios reales</span>
         <h1>Tu negocio no tiene límites. <span class="gradient-text">Tu software tampoco.</span></h1>
-        <p>En MF-Studio creamos ecosistemas digitales que sincronizan tus ventas físicas, tu tienda online y tu
-          logística de reparto en una sola plataforma potente y simple.</p>
+        <p>En MF-Studio creamos software que une tu punto de venta, la facturación electrónica ARCA, tu tienda
+          online y tu logística de reparto en una sola plataforma potente y simple.</p>
         <div class="hero-buttons">
           <a href="#contacto" class="btn btn-primary">Agendá una Consultoría ↗</a>
           <a href="#soluciones" class="btn btn-outline">Ver Soluciones</a>
@@ -512,7 +512,7 @@
             <img width="204" height="76" src="assets/kotlin.png" alt="Kotlin Multiplatform" class="tech-brand-img" />
           </div>
           <h4>Kotlin Multiplatform</h4>
-          <p>Una base de código compartida para Android, iOS y Desktop. Máxima reutilización.</p>
+          <p>Una base de código compartida para Android y Desktop. Máxima reutilización.</p>
         </div>
         <div class="tech-card reveal">
           <div class="tech-logo">
@@ -546,7 +546,7 @@
       <h2 class="section-title reveal">De un local barrial a una <span class="gradient-text">red de distribución.</span>
       </h2>
       <p class="section-subtitle reveal">Nuestro software se adapta al tamaño de tu operación. Estos son algunos
-        escenarios reales donde MF-Studio marca la diferencia.</p>
+        escenarios típicos donde MF-Studio marca la diferencia.</p>
 
       <div class="cases-grid">
         <div class="case-card reveal">
@@ -648,7 +648,7 @@
           </div>
           <div class="pricing-price-box">
             <div class="price-val">$450.000</div>
-            <div class="price-type">Alta inicial</div>
+            <div class="price-type">Pago inicial (incluye licencia)</div>
             <div class="price-recur-note">+ $39.000 / mes (Mant. fiscal y soporte)</div>
           </div>
           <ul class="pricing-features">
@@ -682,7 +682,7 @@
 
         <!-- Plan 3: Multisucursal Cloud (Destacado) -->
         <div class="pricing-card featured reveal">
-          <div class="popular-ribbon">⭐ MÁS ELEGIDO</div>
+          <div class="popular-ribbon">⭐ RECOMENDADO</div>
           <div class="pricing-badge multi">CLOUD MULTISUCURSAL</div>
           <div class="pricing-header">
             <h3>Multisucursal Cloud</h3>
@@ -733,7 +733,7 @@
           <div class="pricing-price-box">
             <div class="price-val"><span class="price-from">Desde</span> $1.290.000</div>
             <div class="price-type">Desarrollo a medida + Alta</div>
-            <div class="price-recur-note purple">Desde $155.000 / mes (Cloud + Web + Soporte 24/7)</div>
+            <div class="price-recur-note purple">Desde $155.000 / mes (Cloud + Web + Soporte prioritario)</div>
           </div>
           <ul class="pricing-features">
             <li>
@@ -784,7 +784,7 @@
           </div>
           <div class="promo-action">
             <div class="promo-price-wrap">
-              <span class="promo-old-price">Antes $465.000</span>
+              <span class="promo-old-price">Por separado $465.000</span>
               <div class="promo-deal-price">$449.000</div>
               <span class="promo-save-badge">Ahorrás $16.000 en el combo</span>
               <span class="promo-pay-label">Pago único final · Sin abono mensual</span>
@@ -795,6 +795,9 @@
           </div>
         </div>
       </div>
+
+      <p class="pricing-legal reveal">Precios en pesos argentinos, vigentes a diciembre de 2026 y sujetos a actualización. Consultá las condiciones de facturación al cotizar.
+        ¿Tenés una distribuidora? <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20cotizar%20Aqua-Gest%20para%20mi%20distribuidora." target="_blank" rel="noopener noreferrer">Aqua-Gest se cotiza a medida: consultanos</a>.</p>
 
       <!-- ======================== EQUIPÁ TU MOSTRADOR (HARDWARE) ======================== -->
       <div class="hardware-section" id="hardware">
@@ -832,7 +835,7 @@
 
           <!-- Kit 2: 2D QR (Recomendado ARCA) -->
           <div class="hardware-card featured reveal">
-            <div class="hw-ribbon">⭐ RECOMENDADO ARCA</div>
+            <div class="hw-ribbon">⭐ RECOMENDADO</div>
             <div class="hw-img-wrap">
               <img width="245" height="230" src="assets/hardware/printer_xp58_usb.webp" alt="Impresora Térmica Xprinter XP-58IIH 58mm USB" class="hw-img" />
               <span class="hw-badge pro">ALTA RESISTENCIA</span>
@@ -842,14 +845,14 @@
                 <h4>Kit Mostrador 2D / QR</h4>
                 <div class="hw-price">+$149.000 <span class="hw-price-note">al plan elegido</span></div>
               </div>
-              <p class="hw-desc">El kit profesional por excelencia. Lee códigos QR oficiales de ARCA, DNI de clientes y pantallas de celulares.</p>
+              <p class="hw-desc">El kit profesional por excelencia. Lee códigos QR, el DNI de tus clientes y códigos en pantallas de celulares.</p>
               <ul class="hw-specs">
                 <li><strong>Impresora Xprinter XP-58IIH USB:</strong> Cabezal de larga vida útil, 90 mm/s, salida para cajón de dinero 12V.</li>
                 <li><strong>Pistola Lectora 2D Imager CMOS USB:</strong> Lee códigos de barras 1D + códigos QR fiscales + DNI argentino + pantallas de teléfono.</li>
                 <li><strong>2 Rollos Térmicos 57mm</strong> de cortesía incluidos.</li>
                 <li><strong>Instalación y Calibración:</strong> Soporte de drivers Windows y verificación de impresión de QR.</li>
               </ul>
-              <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20sumar%20el%20Kit%20Mostrador%202D/QR%20Recomendado%20ARCA%20(+$149.000)." target="_blank" rel="noopener noreferrer" class="btn btn-primary hw-btn">Sumar Kit 2D / QR</a>
+              <a href="https://wa.me/5491133966234?text=Hola%20MF-Studio,%20quiero%20sumar%20el%20Kit%20Mostrador%202D/QR%20(+$149.000)." target="_blank" rel="noopener noreferrer" class="btn btn-primary hw-btn">Sumar Kit 2D / QR</a>
             </div>
           </div>
 
@@ -889,7 +892,7 @@
           <div class="hw-tech-text text-left">
             <h4>Ventaja Técnica MF-Studio: Códigos QR 100% nítidos y legibles</h4>
             <p>
-              Muchas impresoras chinas económicas fallan o imprimen caracteres extraños cuando un software intenta usar comandos de códigos QR nativos del firmware. Nuestro motor de impresión renderiza el código QR de ARCA y de tu Tienda Online internamente a 203 DPI y lo envía como mapa de bits rasterizado ESC/POS directo. El resultado: <strong>comprobantes fiscales y enlaces web que se leen en menos de un segundo con cualquier teléfono o lector</strong>.
+              Muchas impresoras térmicas económicas fallan o imprimen caracteres extraños cuando un software intenta usar comandos de códigos QR nativos del firmware. Nuestro motor de impresión renderiza el código QR de ARCA y de tu Tienda Online internamente a 203 DPI y lo envía como mapa de bits rasterizado ESC/POS directo. El resultado: <strong>comprobantes fiscales y enlaces web que se leen en menos de un segundo con cualquier teléfono o lector</strong>.
             </p>
           </div>
         </div>
@@ -951,7 +954,7 @@
               </svg>
             </button>
             <div class="faq-answer">
-              <p>No, jamás. El sistema trabaja con base de datos local de alto rendimiento en tu computadora. Podés seguir cobrando, emitiendo tickets y registrando tus operaciones con total normalidad. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario.</p>
+              <p>No. El sistema trabaja con una base de datos local en tu computadora, así que podés seguir cobrando, emitiendo tickets y registrando tus operaciones con normalidad. La factura electrónica ARCA sí necesita internet para obtener el CAE. En los planes Cloud (Multisucursal y Omnicanal), cuando se restablece la conexión a internet, todas las ventas se sincronizan solas en segundo plano sin intervención del usuario.</p>
             </div>
           </div>
 
@@ -987,7 +990,7 @@
               </svg>
             </button>
             <div class="faq-answer">
-              <p>Sí, al 100%. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez milimétrica a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares.</p>
+              <p>Sí. Imprimen comprobantes fiscales oficiales con el código QR exigido por ARCA (ex-AFIP) y el código QR de tu tienda web con nitidez a 203 DPI. Nuestro motor de impresión no depende del firmware de la impresora, lo que evita errores de caracteres extraños y asegura lectura instantánea con celulares.</p>
             </div>
           </div>
 
@@ -1006,8 +1009,8 @@
           <h2>Digitalizamos el comercio local con <span class="gradient-text">tecnología de primer nivel.</span></h2>
           <p>MF-Studio nació con una misión clara: que los negocios locales accedan a la misma calidad tecnológica que
             las grandes empresas, pero a su medida y a su alcance.</p>
-          <p>No vendemos licencias genéricas. Diseñamos ecosistemas digitales completos que se adaptan a la operación
-            real de cada cliente.</p>
+          <p>No vendemos software enlatado: configuramos cada sistema para tu rubro y lo adaptamos a la operación
+            real de tu negocio.</p>
           <div class="about-values">
             <div class="about-val">
               <span class="about-val-icon">
