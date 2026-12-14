@@ -1108,6 +1108,15 @@ body.menu-open {
   margin-bottom: 1rem;
 }
 
+.price-iva {
+  display: block;
+  font-size: .42em;
+  font-weight: 600;
+  letter-spacing: .04em;
+  opacity: .75;
+  white-space: nowrap;
+}
+
 .pricing-legal {
   max-width: 760px;
   margin: 2rem auto 0;
