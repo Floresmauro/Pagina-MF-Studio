@@ -15,22 +15,42 @@ document.addEventListener('DOMContentLoaded', () => {
   const hamburger = document.getElementById('hamburger');
   const navLinks = document.getElementById('navLinks');
 
+  const setMenu = (open) => {
+    hamburger.classList.toggle('active', open);
+    navLinks.classList.toggle('open', open);
+    document.documentElement.classList.toggle('menu-open', open);
+    document.body.classList.toggle('menu-open', open);
+    hamburger.setAttribute('aria-expanded', String(open));
+    hamburger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  };
+
   hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    const isNowOpen = navLinks.classList.toggle('open');
-    document.documentElement.classList.toggle('menu-open', isNowOpen);
-    document.body.classList.toggle('menu-open', isNowOpen);
+    setMenu(!navLinks.classList.contains('open'));
   });
 
-  // Close mobile menu on link click
+  // Close mobile menu on link click or Escape
   navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      hamburger.classList.remove('active');
-      navLinks.classList.remove('open');
-      document.documentElement.classList.remove('menu-open');
-      document.body.classList.remove('menu-open');
-    });
+    link.addEventListener('click', () => setMenu(false));
   });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+      setMenu(false);
+      hamburger.focus();
+    }
+  });
+
+  // ── Respect reduced motion for the demo video ──
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(v => {
+      v.removeAttribute('autoplay');
+      v.pause();
+      v.controls = true;
+    });
+  }
+
+  // ── Contact form ──
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) contactForm.addEventListener('submit', handleSubmit);
 
   // ── Reveal on scroll (Intersection Observer) ──
   const reveals = document.querySelectorAll('.reveal');
@@ -103,15 +123,17 @@ async function handleSubmit(e) {
   e.preventDefault();
   const form = e.target;
   const btn = form.querySelector('.form-submit');
+  const status = document.getElementById('formStatus');
   const origText = btn.textContent;
   const formData = new FormData(form);
 
   // Set loading state
   btn.textContent = 'Enviando...';
   btn.disabled = true;
+  if (status) { status.textContent = ''; status.classList.remove('error'); }
 
   try {
-    const response = await fetch(form.action || 'https://formspree.io/f/xbdzyqzj', {
+    const response = await fetch(form.action, {
       method: 'POST',
       body: formData,
       headers: {
@@ -125,15 +147,20 @@ async function handleSubmit(e) {
       btn.style.background = 'var(--accent-green)';
       btn.style.boxShadow = '0 4px 24px rgba(16,185,129,.35)';
       form.reset();
+      if (status) status.textContent = '¡Gracias! Recibimos tu consulta y te respondemos a la brevedad.';
     } else {
       // Error from server
-      const data = await response.json();
+      const data = await response.json().catch(() => ({}));
       throw new Error(data.error || 'Error al enviar');
     }
   } catch (error) {
     console.error('Form submission error:', error);
     btn.textContent = '✕ Error';
     btn.style.background = 'var(--accent-red, #ff4d4d)';
+    if (status) {
+      status.textContent = 'No pudimos enviar tu consulta. Probá de nuevo o escribinos por WhatsApp.';
+      status.classList.add('error');
+    }
   } finally {
     // Reset button after delay
     setTimeout(() => {
